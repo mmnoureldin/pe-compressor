@@ -1,0 +1,10 @@
+[package]
+name = "PeCompressor"
+version = "0.1.0"
+edition = "2021"
+
+# This is a standard console application (uses std, not no_std).
+# It reads a PE file, compresses it with LZW, appends the original size,
+# and writes PeFileCompressed.lzw for embedding in PePacker's .rsrc section.
+
+[dependencies]
